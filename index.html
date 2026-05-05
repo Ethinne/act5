@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malunggay Chips | Premium Product Website</title>
+
+    <style>
+        /* RESET */
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', sans-serif;
+        }
+
+        body{
+            background-size:cover;
+            background-position:center;
+            background-attachment:fixed;
+            color:#f5f5f5;
+            line-height:1.6;
+        }
+
+        /* HEADER */
+        .header{
+            text-align:center;
+            padding:80px 20px;
+            background:rgba(34,55,34,0.75);
+            backdrop-filter:blur(10px);
+            border-bottom:2px solid rgba(191,255,189,0.3);
+        }
+
+        .header h1{
+            font-size:3.5rem;
+            color:#bfffbd;
+            text-shadow:0 0 15px rgba(191,255,189,0.5);
+        }
+
+        .header p{
+            margin-top:10px;
+            font-size:1.2rem;
+            color:#ddd;
+        }
+
+        /* NAVBAR */
+        .navbar{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            padding:18px;
+            background:rgba(15,20,25,0.85);
+            position:sticky;
+            top:0;
+            z-index:1000;
+            backdrop-filter:blur(8px);
+        }
+
+        .navbar a{
+            color:#bfffbd;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .navbar a:hover{
+            color:white;
+            text-shadow:0 0 10px #bfffbd;
+        }
+
+        /* MAIN SECTION */
+        .main{
+            width:90%;
+            max-width:1200px;
+            margin:40px auto;
+            padding:40px;
+            background:rgba(20,25,20,0.78);
+            border-radius:20px;
+            backdrop-filter:blur(10px);
+            box-shadow:0 10px 35px rgba(0,0,0,0.4);
+        }
+
+        .main h2{
+            text-align:center;
+            color:#bfffbd;
+            font-size:2.5rem;
+            margin-bottom:10px;
+        }
+
+        .main h5{
+            text-align:center;
+            color:#bbb;
+            margin-bottom:30px;
+        }
+
+        /* HERO IMAGE */
+        .content-img{
+            width:100%;
+            height:350px;
+            background-size:cover;
+            background-position:center;
+            border-radius:15px;
+            margin-bottom:30px;
+            box-shadow:0 0 20px rgba(191,255,189,0.2);
+        }
+
+        /* PRODUCT DESCRIPTION */
+        .description{
+            text-align:center;
+            font-size:1.1rem;
+            color:#ddd;
+            margin-bottom:40px;
+        }
+
+        /* PRODUCT CARDS */
+        .product-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+            margin-top:30px;
+        }
+
+        .product-card{
+            background:rgba(34,55,34,0.65);
+            padding:25px;
+            border-radius:15px;
+            text-align:center;
+            transition:0.3s;
+            border:1px solid rgba(191,255,189,0.2);
+        }
+
+        .product-card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 0 20px rgba(191,255,189,0.25);
+        }
+
+        .product-card img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+            border-radius:12px;
+            margin-bottom:15px;
+        }
+
+        .product-card h3{
+            color:#bfffbd;
+            margin-bottom:10px;
+        }
+
+        .product-card p{
+            color:#ddd;
+            font-size:0.95rem;
+            margin-bottom:12px;
+        }
+
+        .price{
+            font-size:1.2rem;
+            font-weight:bold;
+            color:#fff;
+            margin-bottom:15px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:10px 22px;
+            background:linear-gradient(45deg,#bfffbd,#5e9b5e);
+            color:#111;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            transform:scale(1.05);
+            box-shadow:0 0 15px rgba(191,255,189,0.4);
+        }
+
+        /* BENEFITS SECTION */
+        .benefits{
+            margin-top:50px;
+            text-align:center;
+        }
+
+        .benefits h2{
+            margin-bottom:20px;
+        }
+
+        .benefits ul{
+            list-style:none;
+            padding:0;
+        }
+
+        .benefits li{
+            margin:10px 0;
+            color:#ddd;
+        }
+
+        /* FOOTER */
+        .footer{
+            margin-top:50px;
+            text-align:center;
+            padding:30px;
+            background:rgba(15,20,25,0.9);
+            color:#aaa;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:768px){
+            .header h1{
+                font-size:2.5rem;
+            }
+
+            .navbar{
+                flex-wrap:wrap;
+                gap:15px;
+            }
+
+            .main{
+                padding:25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        
+    </div>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Benefits</a>
+        <a href="#">About</a>
+        <a href="#">Contact Us</a>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <h2>Premium Healthy Snack</h2>
+       
+
+        <div class="content-img"></div>
+
+        <p class="description">
+            yum yum yummm yum yum yum yuuuummmm
+        </p>
+
+        <!-- PRODUCTS -->
+        <div class="product-card">
+        <h3>Yummy</h3>
+       
+        <div class="price">₱109</div>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+
+        <!-- BENEFITS -->
+        <div class="benefits">
+            <h2>Why Choose Malunggay Chips?</h2>
+            <ul>
+                <li>✔ Rich in Vitamins A, C, and Iron</li>
+                <li>✔ Delicious and Healthy Alternative to Junk Food</li>
+                <li>✔ Perfect for Kids and Adults</li>
+                <li>✔ Locally made and naturally sourced</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <h2>Contact Us</h2>
+        <p>Email: malunggaychips@email.com</p>
+        <p>Phone: +63 912 345 6789</p>
+        <p>© 2026 Malunggay Chips | Premium Product Website</p>
+    </div>
+
+</body>
+</html>
